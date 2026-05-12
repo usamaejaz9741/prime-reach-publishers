@@ -1,0 +1,11 @@
+---
+# cPanel Git™ deployment — copies site files into public_html.
+# Docs: https://docs.cpanel.net/knowledge-base/web-services/guide-to-git-deployment/
+#
+# If $HOME is not set during deploy on your host, replace the export line with:
+#   export DEPLOYPATH=/home/YOUR_CPANEL_USERNAME/public_html/
+# (Username is in cPanel → General Information → Username.)
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html
+    - /bin/cp -R public_html/. $DEPLOYPATH/
