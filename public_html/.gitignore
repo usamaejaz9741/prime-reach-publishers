@@ -1,0 +1,22 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependency folders (added later if we adopt a toolchain)
+node_modules/
+
+# Build / source-map output
+*.map
+
+# Environment / secrets
+.env
+.env.*
+!.env.example

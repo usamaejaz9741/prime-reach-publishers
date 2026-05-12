@@ -1,0 +1,14 @@
+# Stripe secrets (never commit; copy from stripe-config.example.php)
+stripe-config.php
+
+# Dependencies
+public_html/node_modules/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# Sass (optional local maps if generated)
+*.css.map

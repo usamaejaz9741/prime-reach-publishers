@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="google-site-verification" content="hpg-qFen-TRrXlsi2lOV3F346-zx0SkbmSqVZ_RHtP0" />
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', {
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'analytics_storage': 'denied'
+        });
+        function prpLoadGtag() {
+            if (document.getElementById('gtag-script')) return;
+            var s = document.createElement('script');
+            s.id = 'gtag-script';
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-PHNLCHGMRV';
+            document.head.appendChild(s);
+            gtag('consent', 'update', {
+                'ad_storage': 'granted',
+                'ad_user_data': 'granted',
+                'ad_personalization': 'granted',
+                'analytics_storage': 'granted'
+            });
+            gtag('js', new Date());
+            gtag('config', 'G-PHNLCHGMRV');
+            gtag('config', 'AW-18117440039');
+            localStorage.setItem('prp-cookie-consent', 'granted');
+        }
+        if (localStorage.getItem('prp-cookie-consent') === 'granted') {
+            prpLoadGtag();
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Thank You | Prime Reach Publishers</title>
+    <meta name="description"
+        content="Thanks for reaching out to Prime Reach Publishers. A member of our team will be in touch shortly.">
+    <meta name="robots" content="noindex, follow">
+
+    <link rel="shortcut icon" href="assets/images/logos/favicon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome-5.14.0.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="prp-slim-site-header">
+        <div class="inner">
+            <a href="index.html" aria-label="Prime Reach Publishers home">
+                <img src="assets/images/logos/logo.png" alt="Prime Reach Publishers" decoding="async">
+            </a>
+            <nav aria-label="Quick links">
+                <a href="index.html">Home</a>
+                <a href="contact-us.html">Contact</a>
+                <a href="services.html">Services</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-wrapper">
+        <section id="main-content" class="contact-page prp-payment-outcome rpy-100">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <div class="section-title mb-35">
+                            <h1 class="h2">Thank <span>you</span></h1>
+                            <p>
+                                Your message has been received. A member of our team will get back to you shortly.
+                            </p>
+                        </div>
+
+                        <a href="index.html" class="theme-btn">
+                            Back to Home<i class="far fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="cookie-consent">
+        <div class="cookie-inner">
+            <p>We use cookies for analytics and advertising. By clicking "Accept", you consent to our use of cookies.
+                <a href="privacy-policy.html">Privacy Policy</a></p>
+            <div class="cookie-actions">
+                <button type="button" class="cookie-decline"
+                    onclick="document.getElementById('cookie-consent').style.display='none';localStorage.setItem('prp-cookie-consent','denied');">Decline</button>
+                <button type="button" class="cookie-accept"
+                    onclick="prpLoadGtag();document.getElementById('cookie-consent').style.display='none';">Accept</button>
+            </div>
+        </div>
+    </div>
+
+    <button type="button" id="cookie-settings-trigger"
+        onclick="localStorage.removeItem('prp-cookie-consent');document.getElementById('cookie-consent').style.display='block';this.style.display='none';"
+        aria-label="Cookie settings" title="Cookie settings" style="display:none;">&#9881;</button>
+    <script>
+        try {
+            var consent = localStorage.getItem('prp-cookie-consent');
+            if (!consent) {
+                document.getElementById('cookie-consent').style.display = 'block';
+            } else {
+                document.getElementById('cookie-settings-trigger').style.display = 'flex';
+            }
+        } catch (e) { }
+    </script>
+
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
